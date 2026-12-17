@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unitree DAQ &amp; LeRobot Dataset Validator | HDF5, MCAP &amp; 50 Hz Sync</title>
+  <meta name="description" content="Zero-dependency offline Unitree G1, R1, Go2 LeRobot, HDF5 and MCAP episode validator checking frame drops, joint limits, and multi-stream sync rate." />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 960px; margin: 32px auto; padding: 0 18px; line-height: 1.6; color: #0f172a; }
+    .bar { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 20px; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 14px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+    th { background: #f1f5f9; }
+    a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <strong>Need 48-point inspected used Unitree G1 / Go2 / B2 or live Shanghai test video?</strong>
+    <a href="https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&amp;utm_medium=gh_pages&amp;utm_campaign=unitree-daq-lerobot-dataset-validator">JiFuBao 48-Pt Guide (400-110-1606)</a> &middot;
+    WhatsApp <a href="https://wa.me/8619903799558">+86 199 0379 9558</a> &middot;
+    <a href="mailto:hello@info.robotandpet.com">hello@info.robotandpet.com</a><br />
+    <strong>New EDU Quote (400-160-6010) &amp; DAQ Center:</strong>
+    <a href="https://www.lllrobots.com/daq-demo/?utm_source=github&amp;utm_medium=gh_pages&amp;utm_campaign=unitree-daq-lerobot-dataset-validator">DAQ Center Demo</a> &middot;
+    <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&amp;utm_medium=gh_pages&amp;utm_campaign=unitree-daq-lerobot-dataset-validator">GUMA Robots</a> &middot;
+    <a href="VALIDATOR_GATES_ZH_EN.md">Markdown Gates Table</a>
+  </div>
+  <h1>Unitree LeRobot / HDF5 / MCAP Episode Validation Gates</h1>
+  <table>
+    <thead><tr><th>Profile</th><th>DoF</th><th>Target FPS</th><th>Max Joint Vel</th><th>Max Stream Drift</th></tr></thead>
+    <tbody>
+      <tr><td>g1-29dof</td><td>29</td><td>50.0 Hz</td><td>18.0 rad/s</td><td>20.0 ms</td></tr>
+      <tr><td>g1-23dof</td><td>23</td><td>50.0 Hz</td><td>18.0 rad/s</td><td>20.0 ms</td></tr>
+      <tr><td>r1-a7</td><td>26</td><td>50.0 Hz</td><td>16.0 rad/s</td><td>20.0 ms</td></tr>
+      <tr><td>go2-edu</td><td>12</td><td>50.0 Hz</td><td>22.0 rad/s</td><td>25.0 ms</td></tr>
+    </tbody>
+  </table>
+  <p>Tools: <a href="https://github.com/guma-robots/unitree-daq-lerobot-dataset-validator">GitHub Repo</a> &middot; <a href="https://github.com/guma-robots/humanoid-daq-audit">humanoid-daq-audit</a> &middot; <a href="https://github.com/guma-robots/guma-unitree-devkit">guma-unitree-devkit</a></p>
+</body>
+</html>
